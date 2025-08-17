@@ -21,7 +21,7 @@ This project demonstrates **React components, props, and reusable UI design**.
 
 ## 📸 Screenshots
 
-![Contact App Screenshot](ss.png)
+![Contact App Screenshot](public/ss.png)
 
 ## ▶️ Getting Started
 If you're running this locally in VS Code use the commands:
